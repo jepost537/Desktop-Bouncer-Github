@@ -1,0 +1,655 @@
+
+=== EXIT LOG 2025-10-25 21:53:01.905606 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:53:52.622610 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:54:23.880477 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 8966 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:56:15.989494 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:56:19.186261 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:58:51.376574 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:58:58.182780 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:59:02.876503 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:59:27.222650 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 21:59:48.658208 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:02:52.578464 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:10.770177 ===
+Current image size: (52, 52)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4923 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:41.527106 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4382 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:46.215282 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:49.893941 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:53.894965 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:03:56.840343 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:04:35.631743 ===
+Current image size: (32, 32)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 5314 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:05:57.198856 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:07:38.932351 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:13:24.288309 ===
+Current image size: (71, 71)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9028 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:16:47.038235 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 6235 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:18:05.305023 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9840 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:35:27.527901 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9474 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:35:40.671189 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 10099 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:36:04.979699 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:40:10.261524 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9113 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:43:50.252686 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 10616 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:46:23.128543 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 3317 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:46:26.938506 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 3603 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:56:00.758351 ===
+Current image size: (64, 64)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4094 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:56:49.197420 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 5171 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:57:00.961289 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 5080 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:57:16.315861 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 5080 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 22:59:22.979204 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 5167 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:14:12.261142 ===
+Current image size: (81, 81)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9847 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:19:33.785329 ===
+Current image size: (90, 90)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9889 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:19:42.605542 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9648 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:26:49.374391 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9818 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:34:53.950166 ===
+Current image size: (70, 70)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4050 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:48:26.146069 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9648 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:54:25.325973 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 8798 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-25 23:58:30.432270 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4753 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:25:36.156846 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9818 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:31:56.822789 ===
+Current image size: (32, 32)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9996 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:32:28.763513 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9648 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:32:39.700059 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 9648 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:34:35.400556 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 3846 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 00:43:31.524733 ===
+Current image size: (128, 128)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4010 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 02:41:34.611487 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 4083 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+
+
+=== EXIT LOG 2025-10-26 03:00:20.540783 ===
+Current image size: (56, 56)
+About to update shortcut icon...
+  Removed old icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Created new icon file: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+  Icon file verified, size: 3869 bytes
+  Updated shortcut to use: C:\AI_Stuff\Module 3 Part 3\bouncer_icon.ico
+update_shortcut_icon() completed
+About to restore shortcut icon...
+show_shortcut_icon() completed
+=== EXIT COMPLETE ===
+

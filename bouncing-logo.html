@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Logo Screensaver</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background: #000;
+            font-family: Arial, sans-serif;
+        }
+
+        #canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        #controls {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            border-radius: 8px;
+            color: white;
+            z-index: 1000;
+            max-width: 300px;
+            transition: opacity 0.3s;
+        }
+
+        #controls.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        #controls h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        #controls label {
+            display: block;
+            margin: 10px 0 5px 0;
+            font-size: 12px;
+        }
+
+        #controls input[type="text"],
+        #controls input[type="number"],
+        #controls input[type="file"] {
+            width: 100%;
+            padding: 5px;
+            border: 1px solid #555;
+            background: #222;
+            color: white;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        #controls button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            width: 100%;
+        }
+
+        #controls button:hover {
+            background: #45a049;
+        }
+
+        #toggleControls {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            padding: 10px 15px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            z-index: 1001;
+        }
+
+        #toggleControls:hover {
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .info {
+            font-size: 10px;
+            color: #aaa;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <div id="controls">
+        <h3>Bouncing Logo Settings</h3>
+        
+        <label for="imageUrl">Image URL:</label>
+        <input type="text" id="imageUrl" placeholder="Enter image URL or use file upload">
+        
+        <label for="imageFile">Or Upload Image:</label>
+        <input type="file" id="imageFile" accept="image/*">
+        
+        <label for="logoSize">Logo Size (px):</label>
+        <input type="number" id="logoSize" value="150" min="50" max="500">
+        
+        <label for="speed">Speed:</label>
+        <input type="number" id="speed" value="2" min="1" max="10" step="0.5">
+        
+        <button id="applySettings">Apply Settings</button>
+        
+        <div class="info">
+            Press F11 for fullscreen<br>
+            Click "Toggle Controls" to hide/show this panel
+        </div>
+    </div>
+
+    <button id="toggleControls">Toggle Controls</button>
+
+    <script>
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const controls = document.getElementById('controls');
+        const toggleBtn = document.getElementById('toggleControls');
+
+        // Set canvas size
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        // Logo object
+        let logo = {
+            x: 100,
+            y: 100,
+            width: 150,
+            height: 150,
+            dx: 2,
+            dy: 2,
+            image: null,
+            color: [255, 0, 0] // RGB color for tinting
+        };
+
+        // Color cycling
+        const colors = [
+            [255, 0, 0],    // Red
+            [0, 255, 0],    // Green
+            [0, 0, 255],    // Blue
+            [255, 255, 0],  // Yellow
+            [255, 0, 255],  // Magenta
+            [0, 255, 255],  // Cyan
+            [255, 128, 0],  // Orange
+            [128, 0, 255]   // Purple
+        ];
+        let currentColorIndex = 0;
+
+        // Load default DVD-style logo (created with canvas)
+        function createDefaultLogo() {
+            const tempCanvas = document.createElement('canvas');
+            tempCanvas.width = 200;
+            tempCanvas.height = 100;
+            const tempCtx = tempCanvas.getContext('2d');
+            
+            // Draw "DVD" text
+            tempCtx.fillStyle = 'white';
+            tempCtx.font = 'bold 60px Arial';
+            tempCtx.textAlign = 'center';
+            tempCtx.textBaseline = 'middle';
+            tempCtx.fillText('DVD', 100, 50);
+            
+            const img = new Image();
+            img.src = tempCanvas.toDataURL();
+            img.onload = () => {
+                logo.image = img;
+                logo.height = logo.width * (img.height / img.width);
+            };
+        }
+
+        // Load image from URL or file
+        function loadImage(source) {
+            const img = new Image();
+            img.crossOrigin = "anonymous";
+            img.onload = () => {
+                logo.image = img;
+                // Maintain aspect ratio
+                logo.height = logo.width * (img.height / img.width);
+            };
+            img.onerror = () => {
+                alert('Failed to load image. Using default logo.');
+                createDefaultLogo();
+            };
+            img.src = source;
+        }
+
+        // Initialize with default logo
+        createDefaultLogo();
+
+        // Change color
+        function changeColor() {
+            currentColorIndex = (currentColorIndex + 1) % colors.length;
+            logo.color = colors[currentColorIndex];
+        }
+
+        // Draw logo with color tint
+        function drawLogo() {
+            if (!logo.image) return;
+
+            // Create a temporary canvas to apply color tint
+            const tempCanvas = document.createElement('canvas');
+            tempCanvas.width = logo.image.width;
+            tempCanvas.height = logo.image.height;
+            const tempCtx = tempCanvas.getContext('2d');
+
+            // Draw the original image
+            tempCtx.drawImage(logo.image, 0, 0);
+
+            // Apply color tint
+            tempCtx.globalCompositeOperation = 'multiply';
+            tempCtx.fillStyle = `rgb(${logo.color[0]}, ${logo.color[1]}, ${logo.color[2]})`;
+            tempCtx.fillRect(0, 0, tempCanvas.width, tempCanvas.height);
+
+            // Restore original composite operation
+            tempCtx.globalCompositeOperation = 'destination-in';
+            tempCtx.drawImage(logo.image, 0, 0);
+
+            // Draw the tinted image on main canvas
+            ctx.drawImage(tempCanvas, logo.x, logo.y, logo.width, logo.height);
+        }
+
+        // Animation loop
+        function animate() {
+            // Clear canvas
+            ctx.fillStyle = '#000';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Update position
+            logo.x += logo.dx;
+            logo.y += logo.dy;
+
+            // Bounce off edges and change color
+            if (logo.x + logo.width >= canvas.width || logo.x <= 0) {
+                logo.dx = -logo.dx;
+                changeColor();
+            }
+            if (logo.y + logo.height >= canvas.height || logo.y <= 0) {
+                logo.dy = -logo.dy;
+                changeColor();
+            }
+
+            // Keep logo in bounds
+            logo.x = Math.max(0, Math.min(logo.x, canvas.width - logo.width));
+            logo.y = Math.max(0, Math.min(logo.y, canvas.height - logo.height));
+
+            // Draw logo
+            drawLogo();
+
+            requestAnimationFrame(animate);
+        }
+
+        // Start animation
+        animate();
+
+        // Event listeners
+        document.getElementById('applySettings').addEventListener('click', () => {
+            const imageUrl = document.getElementById('imageUrl').value.trim();
+            const logoSize = parseInt(document.getElementById('logoSize').value);
+            const speed = parseFloat(document.getElementById('speed').value);
+
+            if (imageUrl) {
+                loadImage(imageUrl);
+            }
+
+            logo.width = logoSize;
+            if (logo.image) {
+                logo.height = logoSize * (logo.image.height / logo.image.width);
+            }
+
+            // Update speed while maintaining direction
+            const dirX = logo.dx > 0 ? 1 : -1;
+            const dirY = logo.dy > 0 ? 1 : -1;
+            logo.dx = speed * dirX;
+            logo.dy = speed * dirY;
+        });
+
+        document.getElementById('imageFile').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    loadImage(event.target.result);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        toggleBtn.addEventListener('click', () => {
+            controls.classList.toggle('hidden');
+        });
+
+        // Hide controls after 5 seconds
+        setTimeout(() => {
+            controls.classList.add('hidden');
+        }, 5000);
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'c' || e.key === 'C') {
+                controls.classList.toggle('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
